@@ -90,14 +90,17 @@
 ## Структура репозитория (план)
 
 ```text
+<pre>
 to-do-lifecycle/
   README.md
   .gitignore
   .github/
     workflows/
-      mdlint.yml         # GitHub Actions (проверка Markdown)
-  src/                   # (опционально для демо)
+      mdlint.yml   # GitHub Actions (проверка Markdown)
+  src/             # (опционально для демо)
     index.html
     styles.css
     app.js
+</pre>
 ```
+
